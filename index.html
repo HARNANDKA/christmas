@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- REQUIRED for mobile responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Christmas Gift - Anjuuuuu ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Snow Canvas -->
+    <canvas id="snow"></canvas>
+
+    <!-- Clouds -->
+    <div class="clouds">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+      <div class="cloud cloud3"></div>
+    </div>
+
+    <!-- Music (must be user-triggered on mobile) -->
+    <!-- Soft background music -->
+    <audio id="bgMusic" src="bg.mp3" loop preload="auto"></audio>
+
+    <!-- Final song -->
+    <audio id="finalSong" src="song.mp3" preload="auto"></audio>
+
+    <!-- Main Container -->
+    <div id="app">
+      <div class="card active">
+        <h1>
+          MARRY CHRISTMAS! no wait- Marry Me. I meant Merry* AHHH let's do it
+          again 😭😭
+        </h1>
+        <button onclick="next()">Tap me</button>
+      </div>
+
+      <div class="card">
+        <p>
+          🎅HO HO HO HO!! MERRY MERRY CHRISTMASSS SWEETHEART!🎄🎄WoWww...
+          imagine wishing christmas to the Santa Claus of my life...🤶
+        </p>
+        <button onclick="next()">Next</button>
+      </div>
+
+      <div class="card">
+        <p>
+          Anjuuuuu... ur presence alone was a pre-planned gift from God... A
+          gift for true friendship, place where i can be myself... but then with
+          time u unfolded inside me, a very beautiful aspect of life - LOVE. If
+          I thank you everrrrr... just know that im thanking you for everything
+          that has been brought in my life coz of you.. the true safe place to
+          love and be loved... to smile to show everythingggggg to unfold
+          myselfff...❤️
+        </p>
+        <button onclick="next()">Next</button>
+      </div>
+
+      <div class="card">
+        <p>
+          Itne saree giftss jo tune apne akhooo se baatonnn see hugsss se
+          puuchiiii se brainsss se hairrs se har chiz se diya haii na anjuuuu...
+          Mai sab chiz tere sth share krna chahtaa hu babu.. may god give you
+          whateverrr he has in store for me everyyyy gooodddd cuttee pookiie
+          thinggg...
+        </p>
+        <button onclick="next()">Next</button>
+      </div>
+
+      <div class="card">
+        <p>
+          I wanted to do something meaningful.. I couldn't buy a physical gift..
+          but.. here is something for you.. It sounds very stupid to me but ik u
+          like my stupidy.. soo..I hope u will like this too.. 🎁
+        </p>
+        <button onclick="next()">Next</button>
+      </div>
+
+      <div class="card">
+        <div class="gift" onclick="openGift()">🎁</div>
+        <p>Click to open</p>
+      </div>
+
+      <div class="card reveal">
+        <img src="me.jpg" alt="Me with Santa cap" />
+        <h2>Merry Christmas ❤️</h2>
+        <p>From your Santa 🎅</p>
+
+        <!-- Replay Button -->
+        <button onclick="location.reload()">Replay 🎄</button>
+      </div>
+      <!-- Footer -->
+      <div class="footer">Made with love by ur Priyammmmmmmm..</div>
+    </div>
+
+    <!-- Script MUST be last -->
+    <script src="script.js"></script>
+  </body>
+</html>

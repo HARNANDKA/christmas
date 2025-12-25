@@ -1,0 +1,262 @@
+/* -------- RESET -------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(#0b1d3a, #1a2f5a);
+  color: white;
+  overflow: hidden;
+}
+
+/* -------- SNOW CANVAS -------- */
+#snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* -------- APP CONTAINER -------- */
+#app {
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* -------- CARDS -------- */
+.card {
+  display: none;
+  text-align: center;
+  padding: 20px;
+  max-width: 90vw;
+  animation: fade 0.8s ease;
+}
+
+.card.active {
+  display: block;
+}
+
+/* -------- TEXT -------- */
+h1 {
+  font-size: clamp(28px, 6vw, 48px);
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: clamp(24px, 5.5vw, 36px);
+}
+
+p {
+  font-size: clamp(16px, 4.5vw, 22px);
+  margin-bottom: 20px;
+}
+
+/* -------- BUTTON -------- */
+button {
+  padding: 14px 30px;
+  border-radius: 25px;
+  border: none;
+  background: crimson;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* -------- GIFT -------- */
+.gift {
+  font-size: 80px;
+  cursor: pointer;
+  animation: bounce 1s infinite;
+}
+
+/* -------- REVEAL IMAGE -------- */
+.reveal img {
+  width: min(70vw, 240px);
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+/* -------- ANIMATIONS -------- */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+/* -------- CLOUDS -------- */
+.clouds {
+  position: fixed;
+  top: 10%;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  z-index: 0; /* behind snow */
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 100px;
+  filter: blur(2px);
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  width: 100%;
+  height: 100%;
+  border-radius: 100px;
+}
+
+.cloud::before {
+  top: -50%;
+  left: 15%;
+  width: 60%;
+  height: 60%;
+}
+
+.cloud::after {
+  top: -30%;
+  right: 15%;
+  width: 70%;
+  height: 70%;
+}
+
+/* Individual clouds */
+.cloud1 {
+  width: 180px;
+  height: 60px;
+  top: 20%;
+  animation: floatClouds 60s linear infinite;
+}
+
+.cloud2 {
+  width: 240px;
+  height: 80px;
+  top: 45%;
+  animation: floatClouds 90s linear infinite;
+}
+
+.cloud3 {
+  width: 150px;
+  height: 50px;
+  top: 65%;
+  animation: floatClouds 75s linear infinite;
+}
+
+@keyframes floatClouds {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(110vw);
+  }
+}
+/* -------- CLOUDS -------- */
+.clouds {
+  position: fixed;
+  top: 10%;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  z-index: 0; /* behind snow */
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 100px;
+  filter: blur(2px);
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  width: 100%;
+  height: 100%;
+  border-radius: 100px;
+}
+
+.cloud::before {
+  top: -50%;
+  left: 15%;
+  width: 60%;
+  height: 60%;
+}
+
+.cloud::after {
+  top: -30%;
+  right: 15%;
+  width: 70%;
+  height: 70%;
+}
+
+/* Individual clouds */
+.cloud1 {
+  width: 180px;
+  height: 60px;
+  top: 20%;
+  animation: floatClouds 60s linear infinite;
+}
+
+.cloud2 {
+  width: 240px;
+  height: 80px;
+  top: 45%;
+  animation: floatClouds 90s linear infinite;
+}
+
+.cloud3 {
+  width: 150px;
+  height: 50px;
+  top: 65%;
+  animation: floatClouds 75s linear infinite;
+}
+
+@keyframes floatClouds {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(110vw);
+  }
+}
+.footer {
+  position: fixed;
+  bottom: 12px;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.6;
+  z-index: 2;
+}
